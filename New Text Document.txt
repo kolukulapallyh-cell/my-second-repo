@@ -1,0 +1,1 @@
+Git is a version control program install on a local computer system. It operates independently and doesn't require an internet connection.
